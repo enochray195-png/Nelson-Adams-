@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nelson Adams Digital Marketing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Roboto', sans-serif; margin: 0; padding: 0; background-color: #f9f9f9; color: #333; }
+    header { background-color: #1a73e8; color: white; padding: 20px 0; text-align: center; }
+    header h1 { margin: 0; font-size: 2em; }
+    nav { margin-top: 10px; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+    section { padding: 60px 20px; max-width: 1000px; margin: auto; }
+    h2 { color: #1a73e8; }
+    .team-member { margin-bottom: 20px; }
+    .services, .team { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background-color: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+    footer { background-color: #1a73e8; color: white; text-align: center; padding: 20px 0; margin-top: 40px; }
+    a.button { background-color: #1a73e8; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Nelson Adams Digital Marketing</h1>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#team">Team</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="services">
+  <h2>Our Marketing Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Crowdfunding Campaign Marketing</h3>
+      <p>From Kickstarter to Indiegogo, we craft campaigns that maximize backer engagement and funding potential.</p>
+    </div>
+    <div class="card">
+      <h3>Shopify & E-commerce Marketing</h3>
+      <p>Increase sales with tailored digital marketing strategies including SEO, paid ads, and social media campaigns.</p>
+    </div>
+    <div class="card">
+      <h3>Resume Writing & Personal Branding</h3>
+      <p>Boost professional visibility and land more opportunities with optimized resumes, LinkedIn profiles, and branding strategies.</p>
+    </div>
+    <div class="card">
+      <h3>Social Media & Growth Marketing</h3>
+      <p>Engage your audience across platforms, grow your followers, and increase conversions with proven digital marketing tactics.</p>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <h2>Meet Our Team</h2>
+  <div class="team">
+    <div class="card team-member">
+      <h3>Nelson Adams</h3>
+      <p>Founder & CEO. Digital marketing strategist specializing in crowdfunding and growth campaigns.</p>
+    </div>
+    <div class="card team-member">
+      <h3>Laura Weber</h3>
+      <p>Marketing Analyst – expert in campaign optimization and analytics tracking.</p>
+    </div>
+    <div class="card team-member">
+      <h3>Anthony Raymond</h3>
+      <p>Social Media Manager – drives engagement and growth across multiple platforms.</p>
+    </div>
+    <div class="card team-member">
+      <h3>Isaac Elvis</h3>
+      <p>Content Strategist – creates compelling content that converts audiences into customers.</p>
+    </div>
+    <div class="card team-member">
+      <h3>Nonsu Frank</h3>
+      <p>Campaign Consultant – provides insights to maximize fundraising results.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>If you’re interested in learning how we can help your campaign or business grow, get in touch!</p>
+  <a class="button" href="mailto:nelson@digitalmarketing.com">Email Nelson Adams</a>
+</section>
+
+<footer>
+  <p>&copy; 2025 Nelson Adams Digital Marketing. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
